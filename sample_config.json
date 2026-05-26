@@ -1,0 +1,8 @@
+{
+  "estimate": "Point",
+  "scenario": "bau",
+  "technology": "existing",
+  "rep": false,
+  "solver": "gurobi",
+  "data_dir": "data/"
+}
